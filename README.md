@@ -1,6 +1,6 @@
 # A Proof that the Strong Goldbach Conjecture is True by Contradiction 
 
-This repository serves to provide a publicly available version of my manuscript demonstrating a proof that the strong Goldbach conjecture is true by way of contradiction. 
+This repository serves to provide a publicly available version of my [manuscript](Strong_Goldbach_Conjecture_is_True_Manuscript_by_Zachary_Knight_from_Auckland_New_Zealand.pdf) demonstrating a proof that the strong Goldbach conjecture is true by way of contradiction. 
 
 I arrived at the initial construction of the proof in the early morning hours of the 3rd of September, 2026 (New Zealand time zone). Since then, I have been refining the exposition and trying my best to identify if there is some fundamental flaw in the proof that I am failing to identify. 
 
@@ -8,6 +8,6 @@ I am providing a publicly available version for the following reasons:
 1. Each journal that I have submitted my manuscript to over the past three months have rejected on the basis that any proof for a big open math problem, such as the strong Goldbach conjecture, must have an exceptionally clear exposition to be considered. For this reason, I have not received any feedback about the validity of the proof. Which is a fair reason. However, given that I continue to not identify any flaws in my proof, I hope making a publicly available version means that someone may give me some feedback on the validity of the proof. If there is some fundamental flaw in the proof I would like to be made aware of it so that I can improve my understanding of mathematics. Moreover, in the case that the proof is flawed, I hope perhaps some insight may still be extracted, despite its elementary nature.
 2. The continuous influx of news about AI companies and AI-assisted mathematicians solving big open mathematics problems in quick succession since September has increasingly made me anxious that the conjecture may be independently resolved before I am made aware of the validity of my own proof.
 
-I welcome any and all constructive criticism of my manuscript. Please raise these under the Issues tab of this repository.
+I welcome any and all constructive criticism of my [manuscript](Strong_Goldbach_Conjecture_is_True_Manuscript_by_Zachary_Knight_from_Auckland_New_Zealand.pdf). Please raise these under the Issues tab of this repository.
 
 ## [LICENSE - CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/)
