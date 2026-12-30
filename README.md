@@ -1,4 +1,4 @@
-# Goldbach-Conjecture 
+# A Proof that the Strong Goldbach Conjecture is True by Contradiction 
 
 This repository serves to provide a publicly available version of my manuscript demonstrating a proof that the strong Goldbach conjecture is true by way of contradiction. 
 
