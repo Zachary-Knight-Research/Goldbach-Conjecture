@@ -16,7 +16,8 @@ My [manuscript](Strong_Goldbach_Conjecture_is_True_Manuscript_by_Zachary_Knight_
 
 My proof only makes use of very elementary mathematics. I have tried to make my manuscript interpretable to as wide of an audience as possible without requiring any deep level mathematics knowledge as a prerequisite to understand the proof. Strictly regarding the proof (along with the preliminary section), I would say the prerequisites for understanding the proof is to be familiar with the following: 
 - Set builder notation;
-- The basics of propositional logic (implications, logical inference, and proof by contradiction); 
+- The basics of propositional logic (implications, logical inference, and proof by contradiction);
+- Prime and composite numbers (I provide their definitions in the Introduction);
 - Basic algebra; and,  
 - Inequalities and their response to algebraic manipulations.
 
